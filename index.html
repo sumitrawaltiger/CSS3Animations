@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div.box {
+            width: 400px;
+            height: 400px;
+            background: red;
+            margin:200px auto;
+            animation-name:abc;
+            animation-duration: 2s;
+            animation-timing-function: ease-in;
+            animation-iteration-count: 1;
+        }
+        .box2 {
+            width: 400px;
+            height: 400px;
+            background: red;
+            margin:200px auto;
+            animation-name:abc2;
+            animation-duration: 2s;
+            animation-timing-function: ease-in;
+            animation-iteration-count: 1;
+        }
+        .box3 {
+            width: 400px;
+            height: 400px;
+            background: red;
+            margin:200px auto;
+            animation-name:abc3;
+            animation-duration: 2s;
+            animation-timing-function: ease-out;
+            animation-iteration-count: 1;
+        }
+        .box4 {
+            width: 400px;
+            height: 400px;
+            background: red;
+            margin:200px auto;
+            animation-name:abc3;
+            animation-duration: 2s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-direction: reverse;
+        }
+
+        @keyframes abc {
+            0% {
+                transform: rotateZ(0deg);
+            }
+            100% {
+                transform: rotateZ(360deg);
+            }
+        }
+         @keyframes abc2 {
+            0% {
+                transform: rotateZ(0deg);
+            }
+            100% {
+                transform: rotateZ(360deg);
+            }
+        }
+            @keyframes abc3 {
+                0% {
+                    transform: translateX(0px);
+                }
+                50% {
+                    transform: translateX(400px);
+                    background: blue;
+                }
+                100% {
+                    transform: translateX(800px);
+                }
+            }
+            @keyframes abc4 {
+                0% {
+                    transform: translateX(0px);
+                }
+                100% {
+                    transform: translateX(800px);
+                }
+            }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+    <div class="box4"></div>
+</body>
+</html>
